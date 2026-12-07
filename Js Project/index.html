@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Search</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="header">
+    <div class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-film"></i>
+            Movie Search
+        </div>
+        <div class="navLinks">
+            <a href="#" class="homeLink">Home</a>
+            <a href="#" class="movieLink">Movies</a>
+            <a href="#" class="aboutLink">About</a>
+        </div>
+    </div>
+    <div class="googleSearch">
+        <script async src="https://cse.google.com/cse.js?cx=45872de27b7434db5"></script>
+        <div class="gcse-search">
+        </div>
+    </div>
+    <div class="home">
+        <h1>Discover Movies You'll Love</h1>
+        <p>
+            Search and explore movies by title, genre, year and rating.
+        </p>
+    </div>
+</div>
+    <div class="search">
+        <input type="text" class="searchInput" placeholder="Search movie..."    >
+        <button class="searchButton">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            Search
+        </button>
+    </div>
+    <div class="filters">
+        <select class="genre">
+            <option value="all">
+                All Genres
+            </option>
+            <option value="Action">
+                Action
+            </option>
+            <option value="Comedy">
+                Comedy
+            </option>
+            <option value="Drama">
+                Drama
+            </option>
+            <option value="Horror">
+                Horror
+            </option>
+            <option value="Romance">
+                Romance
+            </option>
+            <option value="Sci-Fi">
+                Sci-Fi
+            </option>
+            <option value="Thriller">
+                Thriller
+            </option>
+        </select>
+        <select class="year">
+            <option value="all">
+                All Years
+            </option>
+        </select>
+        <select class="sort">
+            <option value="default">
+                Sort Movies
+            </option>
+            <option value="ratingHigh">
+                Rating: High to Low
+            </option>
+            <option value="ratingLow">
+                Rating: Low to High
+            </option>
+            <option value="yearNew">
+                Newest First
+            </option>
+            <option value="yearOld">
+                Oldest First
+            </option>
+        </select>
+    </div>
+    <div class="count">
+        <p>
+            Movies Found:
+            <span class="movieCount">0</span>
+        </p>
+    </div>
+    <div class="movies">
+    </div>
+    <div class="details">
+        <div class="detailsBox">
+            <button class="close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="poster">
+                <img class="detailPoster" src=""alt="Movie Poster">
+            </div>
+            <div class="info">
+                <h2 class="detailTitle"></h2>
+                <p class="detailRating"></p>
+                <p class="detailYear"></p>
+                <p class="detailGenre"></p>
+                <p class="detailDirector"></p>
+                <p class="detailLanguage"></p>
+                <p class="detailDuration"></p>
+                <h3>
+                    Description
+                </h3>
+                <p class="detailDescription"></p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "title": "Inception",
+        "year": 2010,
+        "genre": "Sci-Fi",
+        "rating": 8.8,
+        "director": "Christopher Nolan",
+        "language": "English",
+        "duration": 148,
+        "poster": "images/Inception.jpg",
+        "description": "A skilled thief enters the dreams of people to steal secrets."
+    },
+    {
+        "id": 2,
+        "title": "Interstellar",
+        "year": 2014,
+        "genre": "Sci-Fi",
+        "rating": 8.7,
+        "director": "Christopher Nolan",
+        "language": "English",
+        "duration": 169,
+        "poster": "images/Interstellar.jpg",
+        "description": "A group of astronauts travel through space to find a new home for humanity."
+    },
+    {
+        "id": 3,
+        "title": "The Dark Knight",
+        "year": 2008,
+        "genre": "Action",
+        "rating": 9.0,
+        "director": "Christopher Nolan",
+        "language": "English",
+        "duration": 152,
+        "poster": "images/Dark.jpg",
+        "description": "Batman faces the Joker, a dangerous criminal who creates chaos in Gotham."
+    },
+    {
+        "id": 4,
+        "title": "Avengers Endgame",
+        "year": 2019,
+        "genre": "Action",
+        "rating": 8.4,
+        "director": "Anthony Russo",
+        "language": "English",
+        "duration": 181,
+        "poster": "images/Avenger.jpg",
+        "description": "The Avengers come together to reverse the destruction caused by Thanos."
+    },
+    {
+        "id": 5,
+        "title": "Titanic",
+        "year": 2007,
+        "genre": "Romance",
+        "rating": 7.9,
+        "director": "James Cameron",
+        "language": "English",
+        "duration": 195,
+        "poster": "images/Titanic.jpg",
+        "description": "A young couple falls in love during the voyage of the Titanic."
+    },
+    {
+        "id": 6,
+        "title": "The Conjuring",
+        "year": 2013,
+        "genre": "Horror",
+        "rating": 7.5,
+        "director": "James Wan",
+        "language": "English",
+        "duration": 112,
+        "poster": "images/The.jpg",
+        "description": "Paranormal investigators help a family experiencing strange events."
+    },
+    {
+        "id": 7,
+        "title": "3 Idiots",
+        "year": 2009,
+        "genre": "Comedy",
+        "rating": 8.4,
+        "director": "Rajkumar Hirani",
+        "language": "Hindi",
+        "duration": 170,
+        "poster": "images/3idiots.jpg",
+        "description": "Three college friends experience friendship, education and life together."
+    },
+    {
+        "id": 8,
+        "title": "Jailer",
+        "year": 2023,
+        "genre": "Action",
+        "rating": 7.1,
+        "director": "Nelson Dilipkumar",
+        "language": "Tamil",
+        "duration": 168,
+        "poster": "images/Jailer.jpg",
+        "description": "A retired jailer takes action to protect his family from criminals."
+    },
+    {
+        "id": 9,
+        "title": "Vikram",
+        "year": 2022,
+        "genre": "Action",
+        "rating": 8.3,
+        "director": "Lokesh Kanagaraj",
+        "language": "Tamil",
+        "duration": 174,
+        "poster": "images/Vikaram.jpg",
+        "description": "A special agent investigates a series of mysterious murders."
+    },
+    {
+        "id": 10,
+        "title": "Leo",
+        "year": 2023,
+        "genre": "Action",
+        "rating": 7.2,
+        "director": "Lokesh Kanagaraj",
+        "language": "Tamil",
+        "duration": 164,
+        "poster": "images/Leo.jpg",
+        "description": "A peaceful cafe owner is forced to face his mysterious past."
+    }
+]
